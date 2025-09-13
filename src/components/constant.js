@@ -1,0 +1,2 @@
+export const APP_ID=1061481106
+export const SERVER_SECRET="884de8333a7e1b24e19eef33e95da527"
